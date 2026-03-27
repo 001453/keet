@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.venv/
+venv/
+ENV/
+
+# Yerel durum / gizli ayar (GitHub'a gitmesin)
+sent_urls.json
+sent_urls_cloud.json
+sent_urls_*.json
+bridge_state.json
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
